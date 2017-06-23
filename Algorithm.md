@@ -61,7 +61,9 @@
 
 
 `if (playerCards[i] % 100 == 1) {`
-   `printf("%d번째 카드 A의 값을 1또는 11로 선택해주세요 : ", i + 1);`
+   
+
+      `printf("%d번째 카드 A의 값을 1또는 11로 선택해주세요 : ", i + 1);`
 			`do {`
 				`scanf("%i", &aChoice); `
 				`fflush(stdin);`
